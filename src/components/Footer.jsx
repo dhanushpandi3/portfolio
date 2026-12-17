@@ -1,6 +1,7 @@
 import { ArrowUp } from 'lucide-react';
 import { useLocation, useNavigate } from 'react-router-dom';
 import { navLinks, personalInfo } from '../data/portfolioData';
+import { BrandLogo } from './BrandLogo';
 import { SocialLinks } from './SocialLinks';
 
 const CURRENT_YEAR = new Date().getFullYear();
@@ -34,14 +35,9 @@ export function Footer() {
             <a
               href="#home"
               onClick={(e) => handleLinkClick(e, 'home')}
-              className="inline-flex items-center gap-2.5 group focus:outline-none"
+              className="inline-flex items-center focus:outline-none"
             >
-              <span className="flex items-center justify-center w-9 h-9 rounded-xl bg-gradient-to-br from-[#2563EB] to-[#8B5CF6] text-[#F8FAFC] font-bold text-sm shadow-md shadow-[#2563EB]/25">
-                DP
-              </span>
-              <span className="font-heading text-xl font-bold tracking-tight text-[#F8FAFC]">
-                DP<span className="text-[#22D3EE]">.</span>
-              </span>
+              <BrandLogo />
             </a>
             <div>
               <p className="text-base font-semibold text-[#F8FAFC]">{personalInfo.name}</p>

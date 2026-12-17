@@ -8,6 +8,7 @@ import { heroFloatingBadges, personalInfo } from '../data/portfolioData';
 
 export function Hero() {
   const [roleIndex, setRoleIndex] = useState(0);
+  const [imgError, setImgError] = useState(false);
 
   useEffect(() => {
     const interval = setInterval(() => {
@@ -132,12 +133,19 @@ export function Hero() {
                 {/* Glowing Gradient Circular Frame */}
                 <div className="relative mx-auto w-52 h-52 sm:w-60 sm:h-60 rounded-full p-[3px] bg-gradient-to-tr from-[#2563EB] via-[#22D3EE] to-[#8B5CF6] shadow-[0_0_40px_-8px_rgba(34,211,238,0.45)]">
                   <div className="w-full h-full rounded-full bg-[#080D1A] overflow-hidden flex flex-col items-center justify-center relative">
-                    {personalInfo.profileImageUrl ? (
-                      <img
-                        src={personalInfo.profileImageUrl}
-                        alt={personalInfo.name}
-                        className="w-full h-full object-cover"
-                      />
+                    {personalInfo.profileImageUrl && !imgError ? (
+                      <>
+                        <img
+                          src={personalInfo.profileImageUrl}
+                          alt={personalInfo.name}
+                          onError={() => setImgError(true)}
+                          className="w-full h-full object-cover object-top scale-[1.03]"
+                        />
+                        <div
+                          className="absolute inset-0 rounded-full ring-1 ring-inset ring-black/15 shadow-[inset_0_0_24px_rgba(8,13,26,0.35)] pointer-events-none"
+                          aria-hidden="true"
+                        />
+                      </>
                     ) : (
                       /* Clean Profile Image Placeholder */
                       <div className="w-full h-full flex flex-col items-center justify-center bg-gradient-to-b from-[#111B30] to-[#080D1A] p-6 text-center">

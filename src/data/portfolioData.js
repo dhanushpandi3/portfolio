@@ -19,8 +19,8 @@ export const personalInfo = {
   // Resume file located in /public
   resumeUrl: '/Dhanush Pandi CV.pdf',
   resumeDownloadName: 'Dhanush_Pandi_R_Resume.pdf',
-  // Replace with your profile photo path (e.g. '/images/profile.jpg') when ready
-  profileImageUrl: '',
+  // Profile photo located in /public
+  profileImageUrl: '/profileimage.jpg',
   // Configure social URLs via environment variables or update directly below
   socialLinks: {
     github: import.meta.env.VITE_GITHUB_URL || '',

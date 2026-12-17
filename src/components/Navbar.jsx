@@ -5,6 +5,7 @@ import { useLocation, useNavigate } from 'react-router-dom';
 import { navLinks, personalInfo } from '../data/portfolioData';
 import { useScrollSpy } from '../hooks/useScrollSpy';
 import { useScrolled } from '../hooks/useScrolled';
+import { BrandLogo } from './BrandLogo';
 import { Button } from './Button';
 
 const sectionIds = navLinks.map((link) => link.id);
@@ -59,15 +60,10 @@ export function Navbar() {
         <a
           href="#home"
           onClick={(e) => handleNavClick(e, 'home')}
-          className="inline-flex items-center gap-2.5 group focus:outline-none focus-visible:ring-2 focus-visible:ring-[#22D3EE] rounded-lg px-1"
+          className="inline-flex items-center focus:outline-none focus-visible:ring-2 focus-visible:ring-[#22D3EE] rounded-lg px-1"
           aria-label="Dhanush Pandi R — Home"
         >
-          <span className="flex items-center justify-center w-9 h-9 rounded-xl bg-gradient-to-br from-[#2563EB] to-[#8B5CF6] text-[#F8FAFC] font-bold text-sm tracking-tight shadow-md shadow-[#2563EB]/30 group-hover:scale-105 transition-transform">
-            DP
-          </span>
-          <span className="font-heading text-xl font-bold tracking-tight text-[#F8FAFC]">
-            DP<span className="text-[#22D3EE]">.</span>
-          </span>
+          <BrandLogo />
         </a>
 
         {/* Right: Desktop Links & Resume CTA */}

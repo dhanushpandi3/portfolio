@@ -1,24 +1,27 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
   <defs>
+    <linearGradient id="dp-bg" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#111B30" />
+      <stop offset="100%" stop-color="#080D1A" />
+    </linearGradient>
     <linearGradient id="dp-grad" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#2563EB" />
-      <stop offset="55%" stop-color="#8B5CF6" />
-      <stop offset="100%" stop-color="#22D3EE" />
+      <stop offset="50%" stop-color="#22D3EE" />
+      <stop offset="100%" stop-color="#8B5CF6" />
     </linearGradient>
   </defs>
-  <rect width="64" height="64" rx="16" fill="#080D1A" />
-  <rect x="2" y="2" width="60" height="60" rx="14" stroke="url(#dp-grad)" stroke-width="2.5" />
-  <text
-    x="50%"
-    y="53%"
-    dominant-baseline="middle"
-    text-anchor="middle"
+  <rect x="2" y="2" width="60" height="60" rx="16" fill="url(#dp-bg)" stroke="url(#dp-grad)" stroke-width="2.5" />
+  <path
     fill="#F8FAFC"
-    font-family="Poppins, Inter, system-ui, sans-serif"
-    font-size="25"
-    font-weight="700"
-    letter-spacing="-0.5"
-  >
-    DP<tspan fill="#22D3EE">.</tspan>
-  </text>
+    fill-rule="evenodd"
+    clip-rule="evenodd"
+    d="M13 19h8.5c7.2 0 12 4.7 12 13s-4.8 13-12 13H13V19zm5.2 4.8v16.4h3.2c4.2 0 6.8-2.8 6.8-8.2s-2.6-8.2-6.8-8.2h-3.2z"
+  />
+  <path
+    fill="#F8FAFC"
+    fill-rule="evenodd"
+    clip-rule="evenodd"
+    d="M36 19h9c5.1 0 8.5 3.1 8.5 7.9 0 4.8-3.4 7.9-8.5 7.9h-3.8V45H36V19zm5.2 4.7v6.5h3.5c2.2 0 3.6-1.2 3.6-3.25s-1.4-3.25-3.6-3.25h-3.5z"
+  />
+  <circle cx="49.5" cy="42.2" r="3" fill="#22D3EE" />
 </svg>
